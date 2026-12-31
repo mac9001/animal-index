@@ -1,0 +1,1860 @@
+{
+  "categories": [
+    {
+      "id": "mammal",
+      "name": "Mammals",
+      "sortOrder": 1,
+      "description": "Warm-blooded vertebrates with hair or fur and mammary glands, spanning terrestrial megafauna, apex predators, bats, and ocean-going cetaceans."
+    },
+    {
+      "id": "bird",
+      "name": "Birds",
+      "sortOrder": 2,
+      "description": "Feathered, warm-blooded vertebrates with beaks and hollow bones, ranging from high-speed falcons and ocean-spanning albatrosses to flightless ratites."
+    },
+    {
+      "id": "reptile",
+      "name": "Reptiles",
+      "sortOrder": 3,
+      "description": "Ectothermic, scale-covered vertebrates including crocodilians, giant tortoises, sea turtles, monitor lizards, and constrictors."
+    },
+    {
+      "id": "amphibian",
+      "name": "Amphibians",
+      "sortOrder": 4,
+      "description": "Moist-skinned vertebrates bridging aquatic and terrestrial habitats, from neotenic axolotls and giant salamanders to poison dart frogs."
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "sortOrder": 5,
+      "description": "Gill-breathing aquatic vertebrates spanning cartilaginous sharks and manta rays to bony reef swimmers and migratory pelagic giants."
+    },
+    {
+      "id": "invertebrate",
+      "name": "Invertebrates",
+      "sortOrder": 6,
+      "description": "Spineless animals comprising over 95% of animal species, represented here by intelligent cephalopods, giant arthropods, and reef-building or pelagic specialists."
+    }
+  ],
+  "habitats": [
+    {
+      "id": "african-savanna",
+      "name": "African Savanna & Grasslands",
+      "climateZone": "Tropical wet-dry",
+      "continentCoverage": "Sub-Saharan Africa",
+      "elevationOrDepth": "0 to 2000 m",
+      "tagline": "Open acacia plains and seasonal floodplains supporting Earth's richest terrestrial megafauna.",
+      "summary": "Tropical grasslands dotted with acacia trees experience pronounced wet and dry seasons that drive vast herbivore migrations. Elephants, giraffes, lions, cheetahs, and Nile crocodiles form tightly linked grazing and predator-prey networks.",
+      "highlights": [
+        "Home to the Great Migration of over 1.5 million wildebeest and zebras",
+        "Supports the world's largest terrestrial mammal and fastest land sprinter",
+        "Seasonal rainfall shapes grazing corridors and waterhole ecology"
+      ]
+    },
+    {
+      "id": "boreal-tundra",
+      "name": "Arctic & Alpine Tundra",
+      "climateZone": "Polar & subarctic",
+      "continentCoverage": "North America · Eurasia · Antarctica",
+      "elevationOrDepth": "0 to 5000 m",
+      "tagline": "Frozen sea ice, treeless tundra, and high-altitude peaks inhabited by cold-adapted specialists.",
+      "summary": "Extreme seasonal light and subzero temperatures favor thick insulation, seasonal fat reserves, and migratory endurance. Polar bears, snow leopards, emperor penguins, and Arctic foxes thrive across ice shelves, taiga, and alpine ridges.",
+      "highlights": [
+        "Polar bears and emperor penguins depend directly on seasonal sea-ice dynamics",
+        "Snow leopards patrol steep alpine cliffs up to 5,500 meters in Central Asia",
+        "Long-distance migrants exploit brief summer insect and plankton blooms"
+      ]
+    },
+    {
+      "id": "arid-desert",
+      "name": "Arid Deserts & Scrublands",
+      "climateZone": "Hyper-arid & semi-arid",
+      "continentCoverage": "Africa · Australia · Americas · Middle East",
+      "elevationOrDepth": "-86 to 2000 m",
+      "tagline": "Sun-baked dunes, rocky plateaus, and dry scrublands mastered by water-conserving wildlife.",
+      "summary": "Extreme daytime heat, cold nights, and scarce rainfall select for nocturnal activity, burrowing, and metabolic water conservation. Fennec foxes, dromedary camels, Gila monsters, and ostriches thrive where few species can survive.",
+      "highlights": [
+        "Oversized ears and specialized kidneys help desert mammals shed heat and retain water",
+        "Many desert reptiles and amphibians estivate underground for months between rains",
+        "Includes the Sahara, Sonoran, Outback, and Arabian arid belts"
+      ]
+    },
+    {
+      "id": "coral-reefs",
+      "name": "Coral Reefs & Coastal Seas",
+      "climateZone": "Tropical & subtropical marine",
+      "continentCoverage": "Indo-Pacific · Caribbean · Red Sea",
+      "elevationOrDepth": "0 to 200 m",
+      "tagline": "Underwater limestone cities built by coral polyps, teeming with dense marine life.",
+      "summary": "Warm, sunlit shallow seas host symbiotic zooxanthellae algae inside reef-building corals, creating complex three-dimensional shelter for a quarter of all marine species. Reef manta rays, sea turtles, octopuses, and mantis shrimp patrol reef walls and seagrass beds.",
+      "highlights": [
+        "Covers under 1% of the seafloor yet sustains ~25% of all marine species",
+        "Seagrass meadows and lagoons serve as foraging grounds for green sea turtles and dugongs",
+        "Complex reef crevices foster camouflage, mimicry, and symbiosis"
+      ]
+    },
+    {
+      "id": "open-ocean",
+      "name": "Open Ocean & Polar Seas",
+      "climateZone": "Pelagic marine",
+      "continentCoverage": "Global oceans",
+      "elevationOrDepth": "0 to 11000 m",
+      "tagline": "Earth's largest continuous habitat, spanning sunlit epipelagic waters to the abyssal trench.",
+      "summary": "Stretching across 71% of the planet's surface, the pelagic ocean sustains both microscopic krill swarms and Earth's largest animals. Blue whales, great white sharks, wandering albatrosses, and giant squid roam across basin-wide thermal currents.",
+      "highlights": [
+        "Hosts the blue whale, the largest animal ever known to have lived on Earth",
+        "Deep-diving sperm whales and giant squid battle in the mesopelagic twilight zone",
+        "Upwelling currents fuel massive seasonal baitfish and krill aggregations"
+      ]
+    },
+    {
+      "id": "freshwater-wetlands",
+      "name": "Rivers & Freshwater Wetlands",
+      "climateZone": "Global freshwater",
+      "continentCoverage": "All continents except Antarctica",
+      "elevationOrDepth": "0 to 4000 m",
+      "tagline": "Rivers, floodplains, marshes, and lakes uniting aquatic and terrestrial food webs.",
+      "summary": "Though freshwater accounts for less than 1% of Earth's water, rivers and wetlands support roughly 10% of all known animal species. Hippos, axolotls, giant salamanders, platypuses, and river otters depend on clean, connected watersheds.",
+      "highlights": [
+        "Supports ~40% of all fish species and most amphibian life cycles",
+        "Endemic lake and river species such as the axolotl face acute habitat sensitivity",
+        "Floodplain wetlands act as nurseries for fish, birds, and crocodilians"
+      ]
+    },
+    {
+      "id": "temperate-forest",
+      "name": "Temperate Forests & Mountains",
+      "climateZone": "Temperate seasonal",
+      "continentCoverage": "North America · Europe · East Asia · Oceania",
+      "elevationOrDepth": "0 to 3500 m",
+      "tagline": "Four-season deciduous, mixed, and bamboo forests across mid-latitude continents.",
+      "summary": "Distinct winters and warm summers drive hibernation, migration, and specialized foraging. Grizzly bears, gray wolves, giant pandas, bald eagles, and red kangaroos occupy diverse woodland and montane corridors.",
+      "highlights": [
+        "Giant pandas rely almost exclusively on montane bamboo forests in southwestern China",
+        "Gray wolves and brown bears regulate herbivore populations across northern woodlands",
+        "Seasonal leaf fall enriches forest-floor soils and amphibian habitats"
+      ]
+    },
+    {
+      "id": "tropical-rainforest",
+      "name": "Tropical Rainforests",
+      "climateZone": "Equatorial humid",
+      "continentCoverage": "South America · Central Africa · Southeast Asia",
+      "elevationOrDepth": "0 to 1500 m",
+      "tagline": "Multi-layered evergreen canopies harboring more than half of Earth's terrestrial biodiversity.",
+      "summary": "Warm temperatures and year-round rainfall sustain towering emergent trees, shaded understories, and nutrient-rich river basins. Jaguars, gorillas, harpy eagles, and poison dart frogs specialize across distinct vertical canopy strata.",
+      "highlights": [
+        "Contains over 50% of known land-dwelling plant and animal species",
+        "Vertical stratification creates distinct canopy, understory, and forest-floor niches",
+        "Includes the Amazon, Congo, and Indo-Malayan rainforest basins"
+      ]
+    }
+  ],
+  "animals": [
+    {
+      "id": "axolotl",
+      "commonName": "Axolotl",
+      "scientificName": "Ambystoma mexicanum",
+      "categoryId": "amphibian",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Critically Endangered",
+      "lengthCm": 25,
+      "weightKg": 0.2,
+      "topSpeedKmh": 10,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Lake Xochimilco (Mexico City)",
+      "colorHex": "#f2b8c6",
+      "tagline": "Feathered-gill Mexican salamander capable of regenerating entire limbs, spine, and brain tissue.",
+      "overview": "The axolotl is a neotenic salamander native exclusively to the ancient canal remnants of Lake Xochimilco in Mexico City. Unlike other amphibians, it retains its feathery external gills and aquatic lifestyle into adulthood instead of metamorphosing onto land.",
+      "anatomyNotes": "Biologists prize the axolotl for its extraordinary regenerative capacity: it can regrow severed limbs, heart tissue, spinal cord segments, and parts of its brain without scarring.",
+      "ecologyNotes": "Wild populations are Critically Endangered due to urbanization, water pollution, and invasive carp and tilapia, even as millions live in aquariums and research labs.",
+      "keyFacts": [
+        "Retains larval feathery gills throughout adulthood (neoteny)",
+        "Regenerates limbs, spinal cord, and heart tissue without scars",
+        "Wild range is restricted to Lake Xochimilco canals in Mexico"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/1095/53947343"
+      ]
+    },
+    {
+      "id": "poison-dart-frog",
+      "commonName": "Blue Poison Dart Frog",
+      "scientificName": "Dendrobates tinctorius azureus",
+      "categoryId": "amphibian",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 4.5,
+      "weightKg": 0.008,
+      "topSpeedKmh": 5,
+      "lifespanYears": 10,
+      "diet": "Carnivore",
+      "region": "Suriname & Northern South America",
+      "colorHex": "#2563eb",
+      "tagline": "Electric-blue rainforest jewel whose skin toxins come from its ant and beetle diet.",
+      "overview": "The blue poison dart frog advertises its toxicity with dazzling cobalt-blue skin patterned with black spots—a classic example of aposematic warning coloration. Measuring just 4 centimeters long, males defend small mossy territories with soft buzzing calls.",
+      "anatomyNotes": "Crucially, dart frogs do not manufacture toxins themselves; they sequester lipophilic alkaloids from eating rainforest ants, mites, and beetles—so captive-bred frogs fed fruit flies are completely harmless.",
+      "ecologyNotes": "After tadpoles hatch on the forest floor, parents carry them piggyback up into water-filled bromeliad leaves high in the canopy.",
+      "keyFacts": [
+        "Bright blue skin warns predators of potent skin alkaloids",
+        "Toxicity derives strictly from wild ant and beetle prey",
+        "Parents carry tadpoles piggyback into treetop bromeliads"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/55204/11265402"
+      ]
+    },
+    {
+      "id": "chinese-giant-salamander",
+      "commonName": "Chinese Giant Salamander",
+      "scientificName": "Andrias davidianus",
+      "categoryId": "amphibian",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Critically Endangered",
+      "lengthCm": 160,
+      "weightKg": 50,
+      "topSpeedKmh": 5,
+      "lifespanYears": 60,
+      "diet": "Carnivore",
+      "region": "Central & Southern China",
+      "colorHex": "#5c4c43",
+      "tagline": "World's largest living amphibian, breathing through wrinkled folds of skin in mountain streams.",
+      "overview": "The Chinese giant salamander is the largest amphibian on Earth, historically reaching up to 1.8 meters long in cool, rocky mountain streams. Because its lungs are tiny, it absorbs oxygen directly through extensively folded, slimy skin ripples.",
+      "anatomyNotes": "Almost blind, it relies on sensory nodes running along its head and flanks to detect tiny water vibrations from passing crabs, fish, and frogs.",
+      "ecologyNotes": "Recent genetic studies show it represents a complex of distinct species, all severely threatened by habitat damming and poaching.",
+      "keyFacts": [
+        "Largest living amphibian on Earth up to 1.8 meters",
+        "Absorbs oxygen through wrinkled skin rather than lungs",
+        "Relies on lateral-line vibration sensors instead of eyesight"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/1272/3375181"
+      ]
+    },
+    {
+      "id": "goliath-frog",
+      "commonName": "Goliath Frog",
+      "scientificName": "Conraua goliath",
+      "categoryId": "amphibian",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Endangered",
+      "lengthCm": 32,
+      "weightKg": 3.3,
+      "topSpeedKmh": 12,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Cameroon & Equatorial Guinea",
+      "colorHex": "#6b705c",
+      "tagline": "World's largest living frog, building rock-walled tadpole nurseries in fast rivers.",
+      "overview": "Weighing up to 3.3 kilograms—as heavy as a house cat—the goliath frog is the largest living frog on Earth, restricted to fast-flowing, oxygenated rivers in Cameroon and Equatorial Guinea.",
+      "anatomyNotes": "Unlike almost all other frogs, goliath frogs lack a vocal sac and cannot croak, communicating silently or with faint whistles. Adults clear boulders weighing up to 2 kilograms to build sheltered stone pools for their eggs.",
+      "ecologyNotes": "Deforestation and river damming have sharply reduced its remaining waterfall habitats.",
+      "keyFacts": [
+        "Largest living frog species on Earth at up to 3.3 kg",
+        "Lacks a vocal sac and does not croak",
+        "Moves heavy river stones to construct rocky tadpole nests"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/5263/18368854"
+      ]
+    },
+    {
+      "id": "red-eyed-tree-frog",
+      "commonName": "Red-Eyed Tree Frog",
+      "scientificName": "Agalychnis callidryas",
+      "categoryId": "amphibian",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 7,
+      "weightKg": 0.015,
+      "topSpeedKmh": 8,
+      "lifespanYears": 5,
+      "diet": "Carnivore",
+      "region": "Central America",
+      "colorHex": "#22c55e",
+      "tagline": "Neon-green canopy frog startling predators with sudden flashes of bright red eyes.",
+      "overview": "The red-eyed tree frog is an iconic nocturnal amphibian of Central American rainforests. By day, it tucks its bright orange feet and blue-striped flanks beneath a leaf, camouflaging itself as a green leaf bump until disturbed.",
+      "anatomyNotes": "If a snake or bird approaches, it snaps open huge crimson eyes and flashes neon-orange toes—a 'startle coloration' distraction that buys a split second to leap to safety.",
+      "ecologyNotes": "Females lay gelatinous egg clutches on leaves overhanging ponds so hatching tadpoles drop straight into water below.",
+      "keyFacts": [
+        "Startle coloration flashes crimson eyes and orange feet at predators",
+        "Sticky toe pads grip wet vertical rainforest leaves",
+        "Tadpoles hatch from overhanging leaves straight into ponds"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/55290/3028059"
+      ]
+    },
+    {
+      "id": "bald-eagle",
+      "commonName": "Bald Eagle",
+      "scientificName": "Haliaeetus leucocephalus",
+      "categoryId": "bird",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 90,
+      "weightKg": 5.5,
+      "topSpeedKmh": 120,
+      "lifespanYears": 28,
+      "diet": "Carnivore",
+      "region": "North America",
+      "colorHex": "#4a3728",
+      "tagline": "Iconic North American sea eagle snatching fish from rivers and lakes.",
+      "overview": "The bald eagle is a powerful fish-eating raptor native to North American coasts, rivers, and lakes. Its striking white head and tail plumage only develop around age four or five, following mottled brown juvenile stages.",
+      "anatomyNotes": "Spiny spicules on the undersides of its toes grip slippery salmon, while razor-sharp eyesight resolves fish movement from over a kilometer aloft. Breeding pairs add sticks to the same giant nest every year, sometimes exceeding 2 tons.",
+      "ecologyNotes": "Recovered from fewer than 500 pairs in the lower 48 US states in 1963 to over 70,000 breeding pairs today.",
+      "keyFacts": [
+        "Builds the largest tree nests of any North American bird",
+        "Grip strength is roughly ten times stronger than a human hand",
+        "Recovered dramatically after DDT bans and habitat protection"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22695144/204970838"
+      ]
+    },
+    {
+      "id": "common-ostrich",
+      "commonName": "Common Ostrich",
+      "scientificName": "Struthio camelus",
+      "categoryId": "bird",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 250,
+      "weightKg": 130,
+      "topSpeedKmh": 70,
+      "lifespanYears": 40,
+      "diet": "Omnivore",
+      "region": "Sub-Saharan Africa",
+      "colorHex": "#27272a",
+      "tagline": "World's largest and fastest flightless bird, laying 1.4-kilogram eggs.",
+      "overview": "The common ostrich is the largest living bird on Earth, standing up to 2.7 meters tall and sprinting across open savannas at 70 km/h. Unable to fly, ostriches compensate with keen binocular vision and devastating forward kicks.",
+      "anatomyNotes": "Uniquely among birds, ostriches have only two toes per foot, with a thick inner claw built for high-speed traction. Their eyes—measuring 5 centimeters across—are the largest of any land vertebrate.",
+      "ecologyNotes": "Multiple females lay eggs into a single communal nest guarded by the dominant pair, maximizing survival against jackals and hyenas.",
+      "keyFacts": [
+        "Largest and heaviest living bird species",
+        "Only bird with two toes on each foot",
+        "Lays the largest single-cell egg of any living animal"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/45020636/132189458"
+      ]
+    },
+    {
+      "id": "emperor-penguin",
+      "commonName": "Emperor Penguin",
+      "scientificName": "Aptenodytes forsteri",
+      "categoryId": "bird",
+      "habitatId": "boreal-tundra",
+      "conservationStatus": "Near Threatened",
+      "lengthCm": 120,
+      "weightKg": 38,
+      "topSpeedKmh": 14,
+      "lifespanYears": 20,
+      "diet": "Carnivore",
+      "region": "Antarctica",
+      "colorHex": "#1e293b",
+      "tagline": "Largest penguin species, incubating single eggs through brutal Antarctic winter nights.",
+      "overview": "Emperor penguins are the only warm-blooded vertebrates to breed directly on Antarctic sea ice during the pitch-black polar winter. After females trek to open sea to feed, males balance a single egg on their feet beneath a warm brood pouch for over 60 days without eating.",
+      "anatomyNotes": "Tightly packed huddles rotate outer birds inward to share warmth against -50°C blizzards, while dense overlapping feathers lock in insulating air.",
+      "ecologyNotes": "Diving deeper than any other bird—past 500 meters—emperor penguins hunt silverfish, krill, and squid beneath the ice.",
+      "keyFacts": [
+        "Tallest and heaviest penguin species at ~1.2 meters",
+        "Males fast for over two months balancing eggs on their feet",
+        "Dives deeper than 500 meters for up to 27 minutes"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22697752/157658053"
+      ]
+    },
+    {
+      "id": "harpy-eagle",
+      "commonName": "Harpy Eagle",
+      "scientificName": "Harpia harpyja",
+      "categoryId": "bird",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 100,
+      "weightKg": 8.5,
+      "topSpeedKmh": 80,
+      "lifespanYears": 35,
+      "diet": "Carnivore",
+      "region": "Central & South America",
+      "colorHex": "#5c636e",
+      "tagline": "Heavyweight rainforest raptor wielding grizzly-sized talons to pluck sloths from the canopy.",
+      "overview": "The harpy eagle is among the largest and most powerful eagles on Earth, ruling the emergent canopy of Neotropical rainforests. Despite a 2-meter wingspan, its relatively short, broad wings weave cleanly between dense jungle branches.",
+      "anatomyNotes": "Rear talons grow up to 13 centimeters long—matching a grizzly bear's claws—delivering crushing force to snatch sloths and monkeys directly off tree limbs.",
+      "ecologyNotes": "Each breeding pair raises only one chick every two to three years, making harpy eagles highly sensitive to rainforest fragmentation.",
+      "keyFacts": [
+        "Rear talons reach 13 cm, matching grizzly bear claws",
+        "Short broad wings allow tight agile turns through dense canopy",
+        "Preys primarily on tree-dwelling sloths and monkeys"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22695998/197957213"
+      ]
+    },
+    {
+      "id": "peregrine-falcon",
+      "commonName": "Peregrine Falcon",
+      "scientificName": "Falco peregrinus",
+      "categoryId": "bird",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 48,
+      "weightKg": 1.1,
+      "topSpeedKmh": 320,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "All continents except Antarctica",
+      "colorHex": "#64748b",
+      "tagline": "Fastest animal on Earth, diving in aerodynamic stoops past 320 km/h.",
+      "overview": "The peregrine falcon is a cosmopolitan raptor famed for high-altitude hunting dives called stoops, striking pigeons and shorebirds mid-air. Once decimated by DDT pesticides, global bans and captive breeding fueled a remarkable recovery across both cliffs and city skyscrapers.",
+      "anatomyNotes": "Bony tubercles inside its nostrils baffle supersonic airflow so its lungs don't rupture during dives, while third eyelids (nictitating membranes) shield its eyes like built-in goggles.",
+      "ecologyNotes": "Thriving on bridges and high-rise ledges, urban peregrines help control city pigeon populations worldwide.",
+      "keyFacts": [
+        "Fastest animal on Earth, exceeding 320 km/h in a dive",
+        "Nostril cones regulate high-speed airflow during stoops",
+        "Found on every continent except Antarctica"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/45354964/206217909"
+      ]
+    },
+    {
+      "id": "snowy-owl",
+      "commonName": "Snowy Owl",
+      "scientificName": "Bubo scandiacus",
+      "categoryId": "bird",
+      "habitatId": "boreal-tundra",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 65,
+      "weightKg": 2.2,
+      "topSpeedKmh": 80,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Circumpolar Arctic",
+      "colorHex": "#eef2f6",
+      "tagline": "Ghost-white Arctic owl hunting lemmings by daylight across open tundra.",
+      "overview": "Unlike most nocturnal owls, the snowy owl hunts during continuous Arctic summer daylight across treeless tundra. Adult males turn nearly pure white with age, while females and juveniles retain dark barring for camouflage on patchy snow.",
+      "anatomyNotes": "Dense feathers cover its legs and toes like insulated boots, while serrated leading-edge wing feathers muffle flight noise to near silence. Asymmetric ear openings pinpoint lemmings moving beneath crusted snow.",
+      "ecologyNotes": "Irruptive winter flights occasionally carry snowy owls thousands of kilometers south into temperate farmlands and coastlines.",
+      "keyFacts": [
+        "Hunts by daylight during continuous Arctic summer sun",
+        "Feathered toes insulate feet down to -40°C",
+        "Booming lemming years can triple clutch sizes"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22689055/205475036"
+      ]
+    },
+    {
+      "id": "wandering-albatross",
+      "commonName": "Wandering Albatross",
+      "scientificName": "Diomedea exulans",
+      "categoryId": "bird",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 135,
+      "weightKg": 9.5,
+      "topSpeedKmh": 108,
+      "lifespanYears": 50,
+      "diet": "Carnivore",
+      "region": "Southern Ocean",
+      "colorHex": "#f1f5f9",
+      "tagline": "Holder of the longest wingspan of any living bird, gliding thousands of kilometers effortlessly.",
+      "overview": "With a wingspan stretching up to 3.5 meters, the wandering albatross circles the stormy Southern Ocean for years at a time without touching land. Dynamic soaring harvests wind shear above ocean waves so the bird travels hundreds of kilometers without flapping.",
+      "anatomyNotes": "A specialized shoulder-lock tendon holds its massive wings outstretched with almost zero muscular energy, while salt glands above the beak excrete excess seawater.",
+      "ecologyNotes": "Returning to sub-Antarctic islands only to breed every two years, pairs perform intricate sky-pointing courtship dances.",
+      "keyFacts": [
+        "Longest wingspan of any living bird up to 3.5 meters",
+        "Shoulder-lock tendon lets it glide without flapping",
+        "Can circumnavigate Antarctica multiple times in a single year"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22698305/132640680"
+      ]
+    },
+    {
+      "id": "atlantic-bluefin-tuna",
+      "commonName": "Atlantic Bluefin Tuna",
+      "scientificName": "Thunnus thynnus",
+      "categoryId": "fish",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 300,
+      "weightKg": 650,
+      "topSpeedKmh": 70,
+      "lifespanYears": 35,
+      "diet": "Carnivore",
+      "region": "North Atlantic & Mediterranean",
+      "colorHex": "#2563eb",
+      "tagline": "Endothermic ocean sprinter crossing the Atlantic in weeks at highway speeds.",
+      "overview": "The Atlantic bluefin tuna is a torpedo-shaped pelagic powerhouse built for continuous high-speed cruising. Unlike almost all bony fish, bluefins maintain warm swimming muscles and eyes, enabling hunts from warm surface waters down into frigid 5°C depths.",
+      "anatomyNotes": "Retractable dorsal and pectoral fins fold flush into body slots to cut drag, while crescent-shaped tails beat rapidly to sustain speeds past 70 km/h.",
+      "ecologyNotes": "After international catch quotas curbed overfishing, Atlantic bluefin populations have shown encouraging signs of recovery.",
+      "keyFacts": [
+        "Warm-blooded physiology powers trans-Atlantic migrations",
+        "Fins fold into aerodynamic body grooves to reduce drag",
+        "Can dive below 1,000 meters in cold water"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/21860/46913402"
+      ]
+    },
+    {
+      "id": "electric-eel",
+      "commonName": "Electric Eel",
+      "scientificName": "Electrophorus electricus",
+      "categoryId": "fish",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 200,
+      "weightKg": 20,
+      "topSpeedKmh": 8,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Amazon & Orinoco Basins",
+      "colorHex": "#475569",
+      "tagline": "Freshwater knifefish generating 860-volt shocks to stun prey in muddy Amazon streams.",
+      "overview": "Despite its name, the electric eel is not a true eel but a specialized South American knifefish. Nearly 80% of its elongated body consists of three specialized electric organs packed with thousands of stacked electrocyte cells acting like biological batteries in series.",
+      "anatomyNotes": "Low-voltage pulses serve as radar in murky blackwater creeks, while high-voltage discharges up to 860 volts remotely paralyze fish and deter caimans.",
+      "ecologyNotes": "Because muddy habitats are oxygen-poor, electric eels must rise to the surface every ten minutes to gulp air.",
+      "keyFacts": [
+        "Generates high-voltage discharges up to 860 volts",
+        "80% of body length is dedicated to battery-like electric organs",
+        "Must surface every ~10 minutes to breathe air"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/167700/6369863"
+      ]
+    },
+    {
+      "id": "great-white-shark",
+      "commonName": "Great White Shark",
+      "scientificName": "Carcharodon carcharias",
+      "categoryId": "fish",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 600,
+      "weightKg": 2000,
+      "topSpeedKmh": 56,
+      "lifespanYears": 70,
+      "diet": "Carnivore",
+      "region": "Temperate & Subtropical Oceans",
+      "colorHex": "#64748b",
+      "tagline": "Apex predatory shark combining warm-blooded muscle power with sixth-sense electroreception.",
+      "overview": "The great white shark is the world's largest predatory fish, patrolling coastal seal colonies and crossing entire ocean basins from California to Hawaii. Unlike cold-blooded fish, a countercurrent heat-exchange network keeps its swimming muscles warmer than surrounding water for explosive bursts.",
+      "anatomyNotes": "Hundreds of gel-filled Ampullae of Lorenzini pores on its snout detect billionth-of-a-volt bioelectric fields from prey heartbeats, while serrated triangular teeth saw cleanly through blubber.",
+      "ecologyNotes": "Playfully breaching entirely clear of the water off South Africa, great whites are vital regulators of marine mammal and sea-lion populations.",
+      "keyFacts": [
+        "Largest predatory fish on Earth up to 6 meters long",
+        "Warm-blooded muscle core powers 56 km/h ambush bursts",
+        "Snout pores detect faint electric fields from beating hearts"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/3855/2878674"
+      ]
+    },
+    {
+      "id": "clownfish",
+      "commonName": "Ocellaris Clownfish",
+      "scientificName": "Amphiprion ocellaris",
+      "categoryId": "fish",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 11,
+      "weightKg": 0.2,
+      "topSpeedKmh": 3,
+      "lifespanYears": 8,
+      "diet": "Omnivore",
+      "region": "Eastern Indian & Western Pacific Oceans",
+      "colorHex": "#f97316",
+      "tagline": "Mucus-shielded reef fish living symbiotically inside stinging sea anemones.",
+      "overview": "The ocellaris clownfish lives exclusively in partnership with venomous sea anemones across Indo-Pacific coral reefs. A specialized sugar-rich mucus coat prevents the anemone's stinging nematocysts from firing, turning deadly tentacles into a safe fortress.",
+      "anatomyNotes": "In return for shelter, clownfish chase away anemone-eating butterflyfish and fertilize the host with nitrogen-rich waste.",
+      "ecologyNotes": "Every clownfish group is a strict size-based hierarchy where the largest fish is female; if she dies, the dominant male changes sex to replace her.",
+      "keyFacts": [
+        "Protective mucus coat blocks deadly anemone stings",
+        "All clownfish are born male and can transition to female",
+        "Defends host anemones against butterflyfish predators"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/188321/1857704"
+      ]
+    },
+    {
+      "id": "reef-manta-ray",
+      "commonName": "Reef Manta Ray",
+      "scientificName": "Mobula alfredi",
+      "categoryId": "fish",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 450,
+      "weightKg": 1400,
+      "topSpeedKmh": 24,
+      "lifespanYears": 40,
+      "diet": "Carnivore",
+      "region": "Indo-Pacific Coral Reefs",
+      "colorHex": "#334155",
+      "tagline": "Graceful flying filter-feeder visiting coral cleaning stations with the largest fish brain.",
+      "overview": "With a wingspan reaching 4.5 meters, the reef manta ray glides effortlessly over tropical coral reefs, funneling plankton into its wide mouth with curled cephalic lobes. Manta rays possess the largest brain-to-body ratio of any fish and recognize themselves in mirror tests.",
+      "anatomyNotes": "They gather regularly at specific reef 'cleaning stations' where small wrasses nibble away parasites and dead skin.",
+      "ecologyNotes": "Slow reproduction—typically a single pup every two to three years—makes manta populations vulnerable to gill-plate fisheries and bycatch.",
+      "keyFacts": [
+        "Largest brain-to-body ratio of any fish species",
+        "Wingspan up to 4.5 meters with graceful winged propulsion",
+        "Visits recurring coral cleaning stations for parasite removal"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/195459/214395983"
+      ]
+    },
+    {
+      "id": "coelacanth",
+      "commonName": "West Indian Ocean Coelacanth",
+      "scientificName": "Latimeria chalumnae",
+      "categoryId": "fish",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Critically Endangered",
+      "lengthCm": 180,
+      "weightKg": 90,
+      "topSpeedKmh": 4,
+      "lifespanYears": 100,
+      "diet": "Carnivore",
+      "region": "Comoros & East African Coast",
+      "colorHex": "#1d4ed8",
+      "tagline": "Ancient lobe-finned 'living fossil' rediscovered in 1938 after 66 million years.",
+      "overview": "Thought extinct since the end of the Cretaceous 66 million years ago, the coelacanth stunned science when a live specimen was trawled off South Africa in 1938. Its paired, limb-like fleshy fins move in an alternating trot pattern reminiscent of four-legged land vertebrates.",
+      "anatomyNotes": "Resting inside deep volcanic sea caves by day, coelacanths drift slowly along steep reef drop-offs at night using an intracranial hinge joint to widen their bite.",
+      "ecologyNotes": "Females carry developing embryos for an extraordinary five-year gestation period and can live roughly a century.",
+      "keyFacts": [
+        "Rediscovered alive in 1938 after 66 million years in fossil obscurity",
+        "Fleshy lobe fins move in an alternating tetrapod-like gait",
+        "Holds the longest known vertebrate gestation (~5 years)"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/11375/199567905"
+      ]
+    },
+    {
+      "id": "whale-shark",
+      "commonName": "Whale Shark",
+      "scientificName": "Rhincodon typus",
+      "categoryId": "fish",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Endangered",
+      "lengthCm": 1200,
+      "weightKg": 19000,
+      "topSpeedKmh": 5,
+      "lifespanYears": 80,
+      "diet": "Carnivore",
+      "region": "Tropical & Warm Temperate Oceans",
+      "colorHex": "#3b6b88",
+      "tagline": "Gentle polka-dotted giant—the largest living fish on Earth, filtering plankton and fish eggs.",
+      "overview": "The whale shark is the largest fish alive today, regularly exceeding 12 meters and 19 metric tons while feeding peacefully on microscopic plankton, krill, and fish spawn. Each individual's constellation of pale spots and stripes is as unique as a human fingerprint.",
+      "anatomyNotes": "Swimming slowly with its 1.5-meter-wide mouth open, it uses specialized sponge-like filter pads inside its gill arches to strain food without clogging.",
+      "ecologyNotes": "Satellite tags show whale sharks diving nearly 2,000 meters into cold mesopelagic waters and migrating thousands of kilometers to seasonal coral-spawning sites.",
+      "keyFacts": [
+        "Largest living fish species on Earth up to 12+ meters",
+        "Unique white spot pattern allows photo-ID tracking worldwide",
+        "Filter-feeds plankton through specialized gill-arch pads"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/19488/2365291"
+      ]
+    },
+    {
+      "id": "coconut-crab",
+      "commonName": "Coconut Crab",
+      "scientificName": "Birgus latro",
+      "categoryId": "invertebrate",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 100,
+      "weightKg": 4.1,
+      "topSpeedKmh": 1,
+      "lifespanYears": 60,
+      "diet": "Omnivore",
+      "region": "Indo-Pacific Islands",
+      "colorHex": "#9a3412",
+      "tagline": "Largest land-living arthropod on Earth, cracking coconuts with 3,300-newton claws.",
+      "overview": "Weighing over 4 kilograms with a leg span of 1 meter, the coconut crab is the largest terrestrial arthropod on the planet. Actually a giant specialized hermit crab, adults abandon snail shells and harden their own abdominal armor.",
+      "anatomyNotes": "Equipped with modified gill chambers called branchiostegal lungs, adult coconut crabs breathe air and would drown if submerged underwater—yet females still march to the ocean surf to release fertilized eggs.",
+      "ecologyNotes": "Their pincers exert up to 3,300 newtons of force, rivaling lions in relative grip strength.",
+      "keyFacts": [
+        "Largest terrestrial arthropod on Earth up to 1 meter leg span",
+        "Adult crabs breathe air and will drown if kept underwater",
+        "Claw pinch force reaches 3,300 newtons, capable of cracking coconuts"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/2811/126813586"
+      ]
+    },
+    {
+      "id": "giant-pacific-octopus",
+      "commonName": "Giant Pacific Octopus",
+      "scientificName": "Enteroctopus dofleini",
+      "categoryId": "invertebrate",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 450,
+      "weightKg": 50,
+      "topSpeedKmh": 40,
+      "lifespanYears": 4,
+      "diet": "Carnivore",
+      "region": "North Pacific Ocean",
+      "colorHex": "#c2410c",
+      "tagline": "Three-hearted, nine-brained cephalopod master of camouflage and tool use.",
+      "overview": "The giant Pacific octopus is the largest known octopus species, spanning up to 4.5 meters across its eight sucker-lined arms. Three hearts pump copper-based blue blood, while two-thirds of its neurons reside directly inside its arms, giving each limb semi-independent touch and taste control.",
+      "anatomyNotes": "Specialized skin cells called chromatophores and papillae shift color and 3D texture in milliseconds to vanish against kelp or boulders.",
+      "ecologyNotes": "In aquariums and the wild, individuals solve latches, open jars, and dismantle valves, though lifespans last only three to five years.",
+      "keyFacts": [
+        "Has three hearts, nine brains, and copper-based blue blood",
+        "Changes skin color and 3D texture in fractions of a second",
+        "Lacks any skeleton, squeezing through openings the size of its beak"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/162958/958268"
+      ]
+    },
+    {
+      "id": "giant-squid",
+      "commonName": "Giant Squid",
+      "scientificName": "Architeuthis dux",
+      "categoryId": "invertebrate",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 1300,
+      "weightKg": 275,
+      "topSpeedKmh": 40,
+      "lifespanYears": 5,
+      "diet": "Carnivore",
+      "region": "Global Deep Oceans",
+      "colorHex": "#b91c1c",
+      "tagline": "Elusive deep-sea cephalopod sporting dinner-plate-sized eyes in the twilight zone.",
+      "overview": "For centuries a creature of maritime legend, the giant squid inhabits deep mesopelagic waters between 300 and 1,000 meters worldwide. Armed with eight arms and two long feeding tentacles tipped with toothed suckers, it grows up to 13 meters long.",
+      "anatomyNotes": "Its eyes—measuring up to 27 centimeters across, the largest in the animal kingdom—detect the faint bioluminescent flashes of deep-sea fish and approaching sperm whales.",
+      "ecologyNotes": "Sucker scars found on sperm whale skin bear witness to titanic battles waged in total darkness.",
+      "keyFacts": [
+        "Possesses the largest eyes in the animal kingdom (~27 cm wide)",
+        "Two long feeding tentacles shoot out to ambush deep-sea fish",
+        "Natural prey of deep-diving sperm whales"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/163265/991505"
+      ]
+    },
+    {
+      "id": "monarch-butterfly",
+      "commonName": "Monarch Butterfly",
+      "scientificName": "Danaus plexippus",
+      "categoryId": "invertebrate",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 10,
+      "weightKg": 0.0005,
+      "topSpeedKmh": 15,
+      "lifespanYears": 0.7,
+      "diet": "Herbivore",
+      "region": "North America · Central Mexico",
+      "colorHex": "#f59e0b",
+      "tagline": "Multi-generational migrant navigating 4,800 km to Mexican oyamel fir forests.",
+      "overview": "Every autumn, millions of North American monarch butterflies embark on a 4,800-kilometer migration from Canada and the United States to high-altitude oyamel fir forests in central Mexico—a journey no single butterfly has ever flown before.",
+      "anatomyNotes": "Using a sun compass calibrated by circadian clocks inside their antennae, monarchs navigate with pinpoint accuracy. Caterpillars feed exclusively on milkweed, sequestering bitter cardenolides that make adult butterflies toxic to birds.",
+      "ecologyNotes": "Wintering colonies blanket entire mountain groves so thickly that branches bend under their combined weight.",
+      "keyFacts": [
+        "Flies up to 4,800 km from Canada to central Mexico in a single generation",
+        "Uses an internal antenna sun compass to navigate",
+        "Milkweed diet makes caterpillars and adults distasteful to birds"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/159971/806727"
+      ]
+    },
+    {
+      "id": "peacock-mantis-shrimp",
+      "commonName": "Peacock Mantis Shrimp",
+      "scientificName": "Odontodactylus scyllarus",
+      "categoryId": "invertebrate",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 18,
+      "weightKg": 0.09,
+      "topSpeedKmh": 83,
+      "lifespanYears": 6,
+      "diet": "Carnivore",
+      "region": "Indo-Pacific Coral Reefs",
+      "colorHex": "#14b8a6",
+      "tagline": "Rainbow-armored reef puncher striking with bullet-like acceleration and 16-cone vision.",
+      "overview": "The peacock mantis shrimp is a vividly colored crustacean packing one of the fastest biological strikes on Earth. Spring-loaded raptorial clubs accelerate faster than a .22-caliber bullet, smashing crab shells and creating collapsing cavitation bubbles that briefly flash light and heat.",
+      "anatomyNotes": "Its stalked compound eyes contain 12 to 16 types of color photoreceptors (compared to 3 in humans) plus polarized light detection, enabling rapid color-pattern recognition.",
+      "ecologyNotes": "Living in U-shaped coral rubble burrows, it fiercely defends its lair against intruders.",
+      "keyFacts": [
+        "Strikes at 83 km/h, generating light-emitting cavitation bubbles",
+        "Eyes feature up to 16 photoreceptor types and circular polarization vision",
+        "Spring-loaded saddle mechanism stores elastic strike energy"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/163265/991505"
+      ]
+    },
+    {
+      "id": "honey-bee",
+      "commonName": "Western Honey Bee",
+      "scientificName": "Apis mellifera",
+      "categoryId": "invertebrate",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 1.5,
+      "weightKg": 0.0001,
+      "topSpeedKmh": 24,
+      "lifespanYears": 0.2,
+      "diet": "Herbivore",
+      "region": "Global (Native to Europe · Africa · Middle East)",
+      "colorHex": "#eab308",
+      "tagline": "Eusocial pollinator dancing directions to flowers and sustaining global ecosystems.",
+      "overview": "The western honey bee is a cornerstone insect pollinator living in structured colonies of 20,000 to 60,000 workers led by a single queen. Returning foragers perform a figure-eight 'waggle dance' on the honeycomb to communicate the exact sun-angle direction and distance to nectar patches.",
+      "anatomyNotes": "Workers beat their wings 200 times per second, generating both flight lift and the cooling airflow needed to evaporate nectar into honey and keep brood comb at 35°C.",
+      "ecologyNotes": "Pollinating roughly one-third of human food crops alongside wildflowers, honey bees face pressure from Varroa mites, pesticides, and habitat loss.",
+      "keyFacts": [
+        "Waggle dance encodes distance and solar angle to nectar sources",
+        "Wings beat ~200 times per second to fly and cool the hive",
+        "Essential pollinator for wildflowers and agricultural crops"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/42463639/42463665"
+      ]
+    },
+    {
+      "id": "african-bush-elephant",
+      "commonName": "African Bush Elephant",
+      "scientificName": "Loxodonta africana",
+      "categoryId": "mammal",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Endangered",
+      "lengthCm": 650,
+      "weightKg": 6000,
+      "topSpeedKmh": 40,
+      "lifespanYears": 70,
+      "diet": "Herbivore",
+      "region": "Sub-Saharan Africa",
+      "colorHex": "#8b857e",
+      "tagline": "Earth's largest living land animal, shaping savanna ecosystems with its trunk and tusks.",
+      "overview": "The African bush elephant is the largest terrestrial animal on Earth, with adult bulls standing up to 4 meters tall at the shoulder and weighing over 6 metric tons. Highly social matriarchal herds communicate across kilometers using low-frequency infrasound rumbles.",
+      "anatomyNotes": "Its muscular trunk houses more than 40,000 muscles for grasping, breathing, and spraying dust or water, while oversized vascularized ears radiate excess body heat. Long curved ivory tusks are elongated upper incisors.",
+      "ecologyNotes": "By toppling trees and excavating dry riverbeds for groundwater, elephants act as keystone ecosystem engineers that maintain open savanna grasslands for grazers.",
+      "keyFacts": [
+        "Largest living land mammal up to 6,000 kg",
+        "Uses infrasound calls below human hearing to coordinate herds",
+        "Trunk contains over 40,000 individual muscle fascicles"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/181008073/223031019"
+      ]
+    },
+    {
+      "id": "african-lion",
+      "commonName": "African Lion",
+      "scientificName": "Panthera leo",
+      "categoryId": "mammal",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 250,
+      "weightKg": 190,
+      "topSpeedKmh": 80,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Sub-Saharan Africa & Gir Forest",
+      "colorHex": "#d4a259",
+      "tagline": "The only truly social big cat, hunting and defending territory in coordinated prides.",
+      "overview": "The African lion is an apex savanna predator famous for living in cooperative family groups called prides, typically consisting of related females, cubs, and a coalition of one to four males. Adult males carry a distinctive dark or golden mane that signals health and shields the neck during combat.",
+      "anatomyNotes": "Built for short-range power rather than marathon chases, lions combine retractable claws, a flexible spine, and massive jaw muscles capable of subduing buffalo and zebra.",
+      "ecologyNotes": "By regulating large herbivore numbers and scavenging carcasses alongside hyenas, lions exert strong top-down control over grassland food webs.",
+      "keyFacts": [
+        "Only big cat that lives in cooperative social prides",
+        "Male manes darken with age and testosterone",
+        "Roar can carry up to 8 kilometers across open plains"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/15951/115130419"
+      ]
+    },
+    {
+      "id": "arctic-fox",
+      "commonName": "Arctic Fox",
+      "scientificName": "Vulpes lagopus",
+      "categoryId": "mammal",
+      "habitatId": "boreal-tundra",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 60,
+      "weightKg": 4.5,
+      "topSpeedKmh": 50,
+      "lifespanYears": 6,
+      "diet": "Omnivore",
+      "region": "Circumpolar Arctic",
+      "colorHex": "#dce5ef",
+      "tagline": "Color-shifting tundra survivor enduring temperatures down to -50 degrees Celsius.",
+      "overview": "The Arctic fox thrives on treeless polar tundra where winter temperatures plunge far below freezing. It follows polar bears to scavenge seal remains and caches lemmings and seabird eggs in permafrost larders.",
+      "anatomyNotes": "Seasonal molting turns its coat pure white in winter for snow camouflage and charcoal-brown in summer to match tundra rock. Rounded ears, a short muzzle, and fur-lined footpads minimize heat loss.",
+      "ecologyNotes": "Boom-and-bust lemming cycles directly govern Arctic fox litter sizes, which can exceed ten pups in abundant years.",
+      "keyFacts": [
+        "Coat shifts from snow-white in winter to brown-gray in summer",
+        "Furry footpads insulate paws on bare ice",
+        "Uses Earth's magnetic field to judge snow-covered pounce angles"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/899/57549321"
+      ]
+    },
+    {
+      "id": "blue-whale",
+      "commonName": "Blue Whale",
+      "scientificName": "Balaenoptera musculus",
+      "categoryId": "mammal",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Endangered",
+      "lengthCm": 3000,
+      "weightKg": 150000,
+      "topSpeedKmh": 37,
+      "lifespanYears": 85,
+      "diet": "Carnivore",
+      "region": "Global Oceans",
+      "colorHex": "#486b8a",
+      "tagline": "The largest animal ever known to live on Earth, reaching 30 meters in length.",
+      "overview": "The blue whale surpasses even the largest known sauropod dinosaurs in total mass, growing up to 30 meters long and 150 metric tons. Despite its colossal size, it feeds almost exclusively on tiny shrimp-like krill, engulfing up to 4 tons daily during summer polar blooms.",
+      "anatomyNotes": "A heart the size of a small car pumps blood through a massive aorta, while pleated throat grooves expand like an accordion to swallow 90 tons of water and krill in one lunge before baleen plates filter out the catch.",
+      "ecologyNotes": "Low-frequency songs reaching 188 decibels can travel hundreds of kilometers across entire ocean basins.",
+      "keyFacts": [
+        "Largest animal ever known to have existed on Earth",
+        "Tongue alone weighs roughly as much as an African elephant",
+        "Baleen plates filter up to 4 tons of krill per day"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/2477/156923585"
+      ]
+    },
+    {
+      "id": "three-toed-sloth",
+      "commonName": "Brown-Throated Sloth",
+      "scientificName": "Bradypus variegatus",
+      "categoryId": "mammal",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 60,
+      "weightKg": 4.5,
+      "topSpeedKmh": 0.27,
+      "lifespanYears": 30,
+      "diet": "Herbivore",
+      "region": "Central & South America",
+      "colorHex": "#7a7468",
+      "tagline": "Energy-saving canopy specialist whose fur hosts symbiotic algae for camouflage.",
+      "overview": "The brown-throated three-toed sloth spends nearly its entire life suspended upside down in Neotropical rainforest canopies, moving so slowly that green algae colonize its grooved hairs. Its metabolic rate runs at roughly half that of a typical mammal of the same size.",
+      "anatomyNotes": "Long curved claws lock passively onto branches without muscle effort, and extra neck vertebrae allow the head to rotate up to 270 degrees while scanning for harpy eagles.",
+      "ecologyNotes": "Once a week, sloths descend to the forest floor to defecate—a risky ritual that fertilizes host trees and completes the life cycle of resident sloth moths.",
+      "keyFacts": [
+        "Moves at ~0.27 km/h and digests a single leaf meal over weeks",
+        "Grooved outer fur cultivates green camouflage algae",
+        "Has 8 to 10 neck vertebrae enabling a 270-degree head turn"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/3038/47437046"
+      ]
+    },
+    {
+      "id": "cheetah",
+      "commonName": "Cheetah",
+      "scientificName": "Acinonyx jubatus",
+      "categoryId": "mammal",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 145,
+      "weightKg": 54,
+      "topSpeedKmh": 112,
+      "lifespanYears": 12,
+      "diet": "Carnivore",
+      "region": "Southern & Eastern Africa",
+      "colorHex": "#e0b05a",
+      "tagline": "The fastest land animal on Earth, accelerating from 0 to 100 km/h in three seconds.",
+      "overview": "Unlike other big cats, the cheetah is a diurnal sprint specialist built like a greyhound, relying on stealth stalks followed by explosive high-speed chases across open grasslands. Unable to roar, cheetahs communicate with bird-like chirps and purrs.",
+      "anatomyNotes": "Semi-retractable claws act like running cleats for traction, while an enlarged heart, wide nasal passages, and an extraordinarily flexible spring-loaded spine allow 7-meter strides. A long muscular tail serves as a counterbalance during sharp turns.",
+      "ecologyNotes": "Because cheetahs expend huge energy per sprint and have lighter frames than lions or hyenas, they frequently lose kills to larger scavengers and require broad, connected savanna corridors.",
+      "keyFacts": [
+        "Fastest land mammal reaching ~112 km/h in bursts",
+        "Semi-retractable claws provide sprint traction",
+        "Black 'tear marks' reduce sun glare during daytime hunts"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/219/124366642"
+      ]
+    },
+    {
+      "id": "hippopotamus",
+      "commonName": "Common Hippopotamus",
+      "scientificName": "Hippopotamus amphibius",
+      "categoryId": "mammal",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 420,
+      "weightKg": 1800,
+      "topSpeedKmh": 30,
+      "lifespanYears": 45,
+      "diet": "Herbivore",
+      "region": "Sub-Saharan Africa",
+      "colorHex": "#7d6b75",
+      "tagline": "Semi-aquatic megaherbivore grazing pastures at night and cooling in rivers by day.",
+      "overview": "The common hippopotamus is the third-largest living land mammal, spending daylight hours submerged in African rivers and lakes before emerging at dusk to graze up to 40 kilograms of short grass nightly.",
+      "anatomyNotes": "Rather than sweat glands, hippo skin secretes a thick reddish-orange 'blood sweat' pigment that acts as both natural sunscreen and antibiotic. Canine tusks grow continuously up to 50 centimeters long.",
+      "ecologyNotes": "Hippo dung delivers tons of silicon and organic nutrients into river systems, fueling algae and fish populations downstream.",
+      "keyFacts": [
+        "Secretes natural red-orange sunscreen pigment from skin",
+        "Cannot float—walks and bounds along riverbeds underwater",
+        "Responsible for fertilizing African river food webs"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/10103/18567364"
+      ]
+    },
+    {
+      "id": "dromedary-camel",
+      "commonName": "Dromedary Camel",
+      "scientificName": "Camelus dromedarius",
+      "categoryId": "mammal",
+      "habitatId": "arid-desert",
+      "conservationStatus": "Domesticated",
+      "lengthCm": 300,
+      "weightKg": 550,
+      "topSpeedKmh": 65,
+      "lifespanYears": 40,
+      "diet": "Herbivore",
+      "region": "North Africa & Middle East",
+      "colorHex": "#c8a477",
+      "tagline": "Single-humped desert endurance specialist storing fat rather than water.",
+      "overview": "Adapted over millennia to hyper-arid deserts from Arabia to the Sahara, the dromedary camel can lose up to 25% of its body weight in water without fatal dehydration—and rehydrate by drinking 100 liters in ten minutes.",
+      "anatomyNotes": "Its famous hump stores energy-dense fat rather than water, leaving the rest of the body lean to shed heat. Double rows of eyelashes, closable slit nostrils, and broad leathery footpads conquer blowing sand.",
+      "ecologyNotes": "Allowing core body temperature to swing from 34°C to 41°C minimizes sweating during scorching afternoons.",
+      "keyFacts": [
+        "Hump stores up to 36 kg of fat, not liquid water",
+        "Oval red blood cells resist rupturing during rapid rehydration",
+        "Nostrils seal shut against desert sandstorms"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/41732/168265258"
+      ]
+    },
+    {
+      "id": "platypus",
+      "commonName": "Duck-Billed Platypus",
+      "scientificName": "Ornithorhynchus anatinus",
+      "categoryId": "mammal",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Near Threatened",
+      "lengthCm": 50,
+      "weightKg": 1.7,
+      "topSpeedKmh": 35,
+      "lifespanYears": 17,
+      "diet": "Carnivore",
+      "region": "Eastern Australia & Tasmania",
+      "colorHex": "#695240",
+      "tagline": "Egg-laying venomous mammal hunting underwater with electric bill sensors.",
+      "overview": "The platypus is one of only five surviving monotreme (egg-laying) mammal species, endemic to freshwater creeks and rivers of eastern Australia. Eyes and ears seal shut underwater while it sweeps its duck-like bill side to side across silty stream beds.",
+      "anatomyNotes": "Nearly 40,000 electroreceptors and 60,000 mechanoreceptors in its rubbery bill detect the faint electrical pulses of shrimp and insect larvae muscles. Males carry hollow ankle spurs connected to venom glands.",
+      "ecologyNotes": "Lacking a true stomach, platypuses store prey in cheek pouches and grind shells with keratinized pads at the surface.",
+      "keyFacts": [
+        "One of the only mammals that lays eggs instead of giving birth",
+        "Hunts blind underwater via bill electroreception",
+        "Adult males deliver painful venom through hind-ankle spurs"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/40488/21964009"
+      ]
+    },
+    {
+      "id": "fennec-fox",
+      "commonName": "Fennec Fox",
+      "scientificName": "Vulpes zerda",
+      "categoryId": "mammal",
+      "habitatId": "arid-desert",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 40,
+      "weightKg": 1.4,
+      "topSpeedKmh": 32,
+      "lifespanYears": 12,
+      "diet": "Omnivore",
+      "region": "Sahara Desert",
+      "colorHex": "#e0c9a6",
+      "tagline": "Smallest wild canid, shedding desert heat through oversized 15-centimeter ears.",
+      "overview": "The fennec fox is the tiniest member of the dog family, weighing barely 1.4 kilograms yet sporting 15-centimeter ears. Active strictly at night across Saharan sand dunes, it listens for beetles, lizards, and rodents burrowing beneath the sand.",
+      "anatomyNotes": "Dense blood vessels in its giant ears radiate excess heat, thick fur shields footpads from scorching sand, and specialized kidneys concentrate urine so tightly that fennecs rarely need to drink open water.",
+      "ecologyNotes": "Cool multi-chambered burrows dug into dune bases shelter family groups from lethal midday desert heat.",
+      "keyFacts": [
+        "Smallest wild fox species on Earth",
+        "15 cm ears act as biological radiators and subterranean radar",
+        "Can survive indefinitely without drinking free water"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/41588/46173447"
+      ]
+    },
+    {
+      "id": "giant-panda",
+      "commonName": "Giant Panda",
+      "scientificName": "Ailuropoda melanoleuca",
+      "categoryId": "mammal",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 160,
+      "weightKg": 115,
+      "topSpeedKmh": 32,
+      "lifespanYears": 20,
+      "diet": "Herbivore",
+      "region": "Southwestern China",
+      "colorHex": "#e2e4e8",
+      "tagline": "Bamboo-eating mountain bear that became a global symbol of wildlife conservation.",
+      "overview": "Giant pandas live exclusively in cool, misty bamboo forests across Sichuan, Shaanxi, and Gansu provinces in China. Though classified as bears with a carnivore's short digestive tract, roughly 99% of their diet consists of bamboo shoots, stems, and leaves.",
+      "anatomyNotes": "Because bamboo is low in calories, pandas spend 10 to 16 hours daily eating up to 18 kilograms of stalks, gripping stems with an enlarged wrist bone that functions like an opposable 'pseudo-thumb.'",
+      "ecologyNotes": "Decades of strict reserve protection and corridor restoration helped move the giant panda from Endangered to Vulnerable on the IUCN Red List.",
+      "keyFacts": [
+        "Grips bamboo using a modified wrist bone 'pseudo-thumb'",
+        "Consumes up to 18 kg of bamboo per day",
+        "Does not hibernate, moving downslope in winter instead"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/712/121745669"
+      ]
+    },
+    {
+      "id": "gray-wolf",
+      "commonName": "Gray Wolf",
+      "scientificName": "Canis lupus",
+      "categoryId": "mammal",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 150,
+      "weightKg": 45,
+      "topSpeedKmh": 60,
+      "lifespanYears": 10,
+      "diet": "Carnivore",
+      "region": "North America · Eurasia",
+      "colorHex": "#8c8f94",
+      "tagline": "Cooperative pack predator whose return reshapes entire forest and river ecosystems.",
+      "overview": "The gray wolf is the largest wild member of the dog family, living in structured family packs led by a breeding pair. Wolves coordinate endurance hunts of elk, deer, and caribou across vast forest and tundra territories.",
+      "anatomyNotes": "Sharp shearing carnassial teeth, powerful jaw pressure, and broad paws built for trotting dozens of kilometers daily allow packs to wear down prey much larger than themselves.",
+      "ecologyNotes": "Following reintroduction to Yellowstone, wolves triggered trophic cascades—reducing elk overbrowsing so willow and aspen recovered along streams.",
+      "keyFacts": [
+        "Can trot for hours and sprint up to 60 km/h",
+        "Pack howls coordinate territory defense and reunions",
+        "Keystone predator driving trophic cascades in temperate parks"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/3746/163508960"
+      ]
+    },
+    {
+      "id": "grizzly-bear",
+      "commonName": "Grizzly Bear",
+      "scientificName": "Ursus arctos horribilis",
+      "categoryId": "mammal",
+      "habitatId": "temperate-forest",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 220,
+      "weightKg": 320,
+      "topSpeedKmh": 56,
+      "lifespanYears": 25,
+      "diet": "Omnivore",
+      "region": "Western North America",
+      "colorHex": "#7a5b43",
+      "tagline": "Hump-shouldered brown bear driving salmon-to-forest nutrient cycles.",
+      "overview": "Grizzly bears are North American brown bears distinguished by a prominent muscular shoulder hump and long, slightly curved digging claws. Despite their imposing size, up to 80% of a grizzly's diet can come from berries, roots, nuts, and moths alongside spawning salmon.",
+      "anatomyNotes": "Before winter hibernation, hyperphagia drives them to gain over a kilogram per day, entering dens where heart rate drops below 10 beats per minute without losing bone density.",
+      "ecologyNotes": "By carrying spawned salmon carcasses into riverside forests, grizzlies fertilize old-growth conifers with marine nitrogen.",
+      "keyFacts": [
+        "Shoulder hump powers massive forelimbs for digging",
+        "Heart rate drops to ~8 bpm during winter dormancy",
+        "Transfers ocean-derived nitrogen from salmon into forest trees"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/41688/121229971"
+      ]
+    },
+    {
+      "id": "jaguar",
+      "commonName": "Jaguar",
+      "scientificName": "Panthera onca",
+      "categoryId": "mammal",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Near Threatened",
+      "lengthCm": 180,
+      "weightKg": 96,
+      "topSpeedKmh": 80,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Central & South America",
+      "colorHex": "#d99a3b",
+      "tagline": "The Americas' largest cat and a powerful swimmer that kills prey by piercing the skull.",
+      "overview": "The jaguar is the apex predator of the Amazon Basin and Pantanal wetlands, possessing the strongest relative bite force of any felid. Unlike most cats, jaguars readily enter rivers and flooded forests to ambush caimans, capybaras, and turtles.",
+      "anatomyNotes": "Stocky limbs, a broad head, and rosette-patterned fur with central spots camouflage jaguars in dappled rainforest light, while a melanistic black-panther morph occurs in roughly 10% of individuals.",
+      "ecologyNotes": "As an umbrella species for Neotropical forests and wetlands, healthy jaguar populations indicate intact prey bases and connected river corridors.",
+      "keyFacts": [
+        "Strongest relative bite force among all wild cats",
+        "Readily swims across wide rivers to hunt caimans and turtles",
+        "Dark rosettes enclose smaller spots inside each ring"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/15953/123791436"
+      ]
+    },
+    {
+      "id": "masai-giraffe",
+      "commonName": "Masai Giraffe",
+      "scientificName": "Giraffa camelopardalis tippelskirchi",
+      "categoryId": "mammal",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Endangered",
+      "lengthCm": 550,
+      "weightKg": 1200,
+      "topSpeedKmh": 55,
+      "lifespanYears": 25,
+      "diet": "Herbivore",
+      "region": "Kenya & Tanzania",
+      "colorHex": "#c98e4b",
+      "tagline": "The tallest living terrestrial animal, browsing treetop acacia leaves far above other herbivores.",
+      "overview": "Giraffes tower up to 5.5 meters above the African savanna, exploiting high acacia canopies unavailable to antelopes or zebras. Despite its extraordinary neck length, a giraffe has only seven cervical vertebrae—the same number as humans, each elongated up to 25 centimeters.",
+      "anatomyNotes": "Pumping blood more than 2 meters up to the brain requires a 11-kilogram heart generating twice the blood pressure of most mammals, paired with one-way jugular valves that prevent fainting when drinking.",
+      "ecologyNotes": "Giraffes rarely lie down, sleeping in brief standing naps, and play a vital role in pruning woody savanna vegetation and dispersing acacia seeds.",
+      "keyFacts": [
+        "Tallest land animal on Earth up to 5.5 meters",
+        "Has only seven neck vertebrae, identical in count to humans",
+        "Prehensile dark-purple tongue measures up to 45 centimeters"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/88421036/88421121"
+      ]
+    },
+    {
+      "id": "mountain-gorilla",
+      "commonName": "Mountain Gorilla",
+      "scientificName": "Gorilla beringei beringei",
+      "categoryId": "mammal",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Endangered",
+      "lengthCm": 175,
+      "weightKg": 180,
+      "topSpeedKmh": 40,
+      "lifespanYears": 40,
+      "diet": "Herbivore",
+      "region": "Virunga Mountains & Bwindi",
+      "colorHex": "#3a3d42",
+      "tagline": "Gentle, high-altitude great ape living in tight-knit silverback-led family troops.",
+      "overview": "Mountain gorillas inhabit misty montane cloud forests between 2,200 and 4,300 meters in East-Central Africa. Sharing ~98% of their DNA with humans, they live in cohesive groups led by a dominant silverback male who mediates disputes and defends the troop.",
+      "anatomyNotes": "Longer, thicker black fur insulates them against cold mountain rain, while massive jaws and flat molars grind fibrous bamboo shoots, wild celery, and nettles.",
+      "ecologyNotes": "Intensive community conservation and veterinary monitoring have made mountain gorillas one of the rare great apes whose population has steadily grown in recent decades.",
+      "keyFacts": [
+        "Shares ~98% of its DNA with humans",
+        "Builds a fresh leafy sleeping nest every single evening",
+        "Only wild great ape population showing sustained recovery"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/39999/176396749"
+      ]
+    },
+    {
+      "id": "orca",
+      "commonName": "Orca (Killer Whale)",
+      "scientificName": "Orcinus orca",
+      "categoryId": "mammal",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Data Deficient",
+      "lengthCm": 900,
+      "weightKg": 5400,
+      "topSpeedKmh": 56,
+      "lifespanYears": 80,
+      "diet": "Carnivore",
+      "region": "Global Oceans",
+      "colorHex": "#1e2430",
+      "tagline": "Apex ocean dolphin hunting in matrilineal pods with distinct cultural dialects.",
+      "overview": "The orca is the largest member of the oceanic dolphin family and one of Earth's most widely distributed mammals, roaming from tropical seas to polar pack ice. Distinct ecotypes specialize exclusively on salmon, seals, sharks, or baleen whales.",
+      "anatomyNotes": "Bold black-and-white countershading breaks up its silhouette, while an unusually large, folded brain supports complex vocal dialects and cooperative hunting tactics like wave-washing seals off ice floes.",
+      "ecologyNotes": "Matriarchal grandmothers live decades past reproduction, passing vital foraging knowledge to younger pod members during lean salmon years.",
+      "keyFacts": [
+        "Largest species in the dolphin family",
+        "Different pods speak unique learned vocal dialects",
+        "Coordinates wave-washing and beach-stranding hunting techniques"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/15421/50368125"
+      ]
+    },
+    {
+      "id": "polar-bear",
+      "commonName": "Polar Bear",
+      "scientificName": "Ursus maritimus",
+      "categoryId": "mammal",
+      "habitatId": "boreal-tundra",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 260,
+      "weightKg": 500,
+      "topSpeedKmh": 40,
+      "lifespanYears": 25,
+      "diet": "Carnivore",
+      "region": "Arctic Circle",
+      "colorHex": "#e8eef5",
+      "tagline": "The largest living land carnivore, built to hunt seals across drifting Arctic sea ice.",
+      "overview": "Polar bears are hypercarnivorous marine-adapted bears spending most of their lives on frozen Arctic sea ice rather than land. They ambush ringed and bearded seals at breathing holes using acute smell capable of detecting prey over a kilometer away.",
+      "anatomyNotes": "Beneath dense hollow-core guard hairs—which appear white by scattering visible light—lies jet-black skin and a 10-centimeter layer of blubber. Broad, partially webbed paws act like snowshoes and paddles across icy leads.",
+      "ecologyNotes": "Loss of summer sea ice forces polar bears onto land for longer fasting periods, making them an urgent bellwether of Arctic climate warming.",
+      "keyFacts": [
+        "Skin underneath translucent white fur is jet black",
+        "Can swim continuously for days across open Arctic water",
+        "Relies on sea-ice platforms to hunt lipid-rich seals"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22823/14871490"
+      ]
+    },
+    {
+      "id": "red-kangaroo",
+      "commonName": "Red Kangaroo",
+      "scientificName": "Osphranter rufus",
+      "categoryId": "mammal",
+      "habitatId": "arid-desert",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 160,
+      "weightKg": 85,
+      "topSpeedKmh": 64,
+      "lifespanYears": 22,
+      "diet": "Herbivore",
+      "region": "Australian Outback",
+      "colorHex": "#c46945",
+      "tagline": "Largest living marsupial, bounding across arid plains on spring-like hind tendons.",
+      "overview": "The red kangaroo dominates Australia's arid interior grasslands and deserts, traveling effortlessly in 8-meter bounds. Like other marsupials, joeys are born tiny and jellybean-sized, crawling into the mother's pouch to nurse for months.",
+      "anatomyNotes": "Elastic Achilles tendons store and recycle up to 70% of mechanical energy with each hop, making high-speed travel remarkably fuel-efficient while panting and licking forearms cool the body.",
+      "ecologyNotes": "Females can pause embryonic development (embryonic diapause) during severe drought until rainfall triggers fresh grass growth.",
+      "keyFacts": [
+        "Largest living marsupial reaching 2 meters standing height",
+        "Elastic leg tendons recycle energy on every hop",
+        "Can pause pregnancy during drought via embryonic diapause"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/40567/21953534"
+      ]
+    },
+    {
+      "id": "snow-leopard",
+      "commonName": "Snow Leopard",
+      "scientificName": "Panthera uncia",
+      "categoryId": "mammal",
+      "habitatId": "boreal-tundra",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 130,
+      "weightKg": 45,
+      "topSpeedKmh": 64,
+      "lifespanYears": 15,
+      "diet": "Carnivore",
+      "region": "Central & South Asian Mountains",
+      "colorHex": "#b5bcc4",
+      "tagline": "Elusive 'ghost of the mountains' patrolling snowy ridges up to 5,500 meters high.",
+      "overview": "Snow leopards inhabit steep, rugged alpine cliffs and scree slopes across twelve Central Asian countries. Rather than roaring, they communicate with chuffs, hisses, and scent scrapes left along ridgelines.",
+      "anatomyNotes": "A thick, meter-long fur-covered tail acts as both a balance pole on narrow ledges and a warm scarf wrapped over the face while sleeping. Wide, fur-padded paws distribute weight on snow, and enlarged nasal cavities warm frigid mountain air.",
+      "ecologyNotes": "Preying primarily on blue sheep and ibex, snow leopards indicate the health of fragile high-mountain watersheds supplying water to millions.",
+      "keyFacts": [
+        "Thick tail nearly equals body length for cliff-edge balance",
+        "Unable to roar due to vocal-cord structure",
+        "Inhabits alpine peaks between 3,000 and 5,500 meters"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22732/50664030"
+      ]
+    },
+    {
+      "id": "sperm-whale",
+      "commonName": "Sperm Whale",
+      "scientificName": "Physeter macrocephalus",
+      "categoryId": "mammal",
+      "habitatId": "open-ocean",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 1800,
+      "weightKg": 45000,
+      "topSpeedKmh": 45,
+      "lifespanYears": 70,
+      "diet": "Carnivore",
+      "region": "Global Oceans",
+      "colorHex": "#4a5568",
+      "tagline": "Deep-diving toothed giant plunging over 2,000 meters to hunt giant squid.",
+      "overview": "The sperm whale is the largest toothed predator on Earth, holding the largest brain of any animal (up to 8 kilograms). Its boxy head houses the spermaceti organ—a massive biological sonar lens and buoyancy regulator.",
+      "anatomyNotes": "Focusing intense clicking beams through spermaceti oil, sperm whales echolocate giant and colossal squid in pitch-black mesopelagic depths during dives lasting up to 90 minutes.",
+      "ecologyNotes": "Sleeping vertically in silent drifting groups near the surface, sperm whales also fertilize surface plankton with iron-rich fecal plumes.",
+      "keyFacts": [
+        "Possesses the largest brain of any known animal",
+        "Dives past 2,000 meters on 90-minute breath holds",
+        "Generates Earth's loudest biological sounds at 230 dB clicks"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/41755/160983555"
+      ]
+    },
+    {
+      "id": "spotted-hyena",
+      "commonName": "Spotted Hyena",
+      "scientificName": "Crocuta crocuta",
+      "categoryId": "mammal",
+      "habitatId": "african-savanna",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 150,
+      "weightKg": 70,
+      "topSpeedKmh": 60,
+      "lifespanYears": 25,
+      "diet": "Carnivore",
+      "region": "Sub-Saharan Africa",
+      "colorHex": "#a68b67",
+      "tagline": "Matriarchal pack hunter with one of the strongest bone-crushing bites among mammals.",
+      "overview": "Far from being mere scavengers, spotted hyenas hunt up to 70% of their own food in coordinated clans of up to 80 individuals led by dominant females. Their eerie whooping calls carry across kilometers to rally clan members.",
+      "anatomyNotes": "Equipped with specialized carnassial teeth and vaulted skull crests, spotted hyenas exert bite forces exceeding 4,500 newtons—easily shattering elephant and giraffe leg bones to extract marrow.",
+      "ecologyNotes": "High clan intelligence and cooperative problem-solving allow spotted hyenas to rival lions as dominant savanna predators and vital carcass recyclers.",
+      "keyFacts": [
+        "Females are larger and socially dominant over males",
+        "Can digest bones, hooves, and horns completely",
+        "Live in complex fission-fusion clans up to 80 strong"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/5674/45194782"
+      ]
+    },
+    {
+      "id": "galapagos-giant-tortoise",
+      "commonName": "Galapagos Giant Tortoise",
+      "scientificName": "Chelonoidis niger",
+      "categoryId": "reptile",
+      "habitatId": "arid-desert",
+      "conservationStatus": "Endangered",
+      "lengthCm": 150,
+      "weightKg": 300,
+      "topSpeedKmh": 0.3,
+      "lifespanYears": 150,
+      "diet": "Herbivore",
+      "region": "Galapagos Islands",
+      "colorHex": "#5b584f",
+      "tagline": "Centuries-old island giant shaping Galapagos vegetation through slow grazing.",
+      "overview": "Galapagos giant tortoises are the largest living tortoises on Earth, famous for inspiring Charles Darwin's insights into island evolution. Distinct island populations evolved either dome-shaped shells for lush highlands or saddle-backed shells to reach tall cactus pads in arid lowlands.",
+      "anatomyNotes": "Slow metabolic rates and vast internal water storage allow tortoises to survive over a year without food or drinking water, while lifespans regularly surpass 100 to 150 years.",
+      "ecologyNotes": "Acting as 'island gardeners,' tortoises disperse seeds and maintain open cactus and grass clearings.",
+      "keyFacts": [
+        "Longest-lived land vertebrates, often exceeding 150 years",
+        "Shell shape adapts between highland domes and arid saddlebacks",
+        "Can survive up to a year without food or water"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/9023/12951256"
+      ]
+    },
+    {
+      "id": "gila-monster",
+      "commonName": "Gila Monster",
+      "scientificName": "Heloderma suspectum",
+      "categoryId": "reptile",
+      "habitatId": "arid-desert",
+      "conservationStatus": "Near Threatened",
+      "lengthCm": 55,
+      "weightKg": 1.2,
+      "topSpeedKmh": 2.4,
+      "lifespanYears": 20,
+      "diet": "Carnivore",
+      "region": "Southwestern US & Northwestern Mexico",
+      "colorHex": "#e07a38",
+      "tagline": "Venomous beaded desert lizard storing fat in its tail and inspiring diabetes medicine.",
+      "overview": "The Gila monster is one of the very few venomous lizards native to North America, spending up to 95% of its life inside cool underground burrows in the Sonoran and Mojave deserts. Bold orange-and-black bead-like scales warn predators of its painful neurotoxic bite.",
+      "anatomyNotes": "Rather than injecting venom through hollow fangs, Gila monsters chew venom along grooved lower teeth. A chemical compound in its saliva (exendin-4) inspired the GLP-1 class of human diabetes and metabolic drugs.",
+      "ecologyNotes": "In spring, Gila monsters gorge on bird eggs and nestlings, storing enough energy in their thick tails to fast for months.",
+      "keyFacts": [
+        "One of the world's few venomous lizards",
+        "Saliva peptide inspired modern GLP-1 diabetes medications",
+        "Spends ~95% of its life sheltered underground"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/9865/13022716"
+      ]
+    },
+    {
+      "id": "green-anaconda",
+      "commonName": "Green Anaconda",
+      "scientificName": "Eunectes murinus",
+      "categoryId": "reptile",
+      "habitatId": "freshwater-wetlands",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 650,
+      "weightKg": 150,
+      "topSpeedKmh": 8,
+      "lifespanYears": 10,
+      "diet": "Carnivore",
+      "region": "Amazon & Orinoco Basins",
+      "colorHex": "#4f6342",
+      "tagline": "Heaviest snake on Earth, ambushing capybaras and caimans in South American swamps.",
+      "overview": "The green anaconda is the world's heaviest and most massive snake, spending most of its life buoyed in slow-moving tropical rivers, oxbow lakes, and flooded savannas of South America. Eyes and nostrils sit atop its snout so it can float nearly invisible like a crocodile.",
+      "anatomyNotes": "Instead of venom, it relies on immense muscular constriction—wrapping prey and tightening with every exhalation until blood circulation stops. Unhinged lower jaws connected by elastic ligaments swallow prey wider than its own body.",
+      "ecologyNotes": "Olive-green scales patterned with dark ovals blend seamlessly into floating aquatic vegetation.",
+      "keyFacts": [
+        "Heaviest snake species on Earth up to 150+ kg",
+        "Eyes and nostrils sit on top of the head for submerged ambush",
+        "Gives birth to live young rather than laying eggs"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/44580041/44580052"
+      ]
+    },
+    {
+      "id": "green-sea-turtle",
+      "commonName": "Green Sea Turtle",
+      "scientificName": "Chelonia mydas",
+      "categoryId": "reptile",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Endangered",
+      "lengthCm": 120,
+      "weightKg": 200,
+      "topSpeedKmh": 35,
+      "lifespanYears": 70,
+      "diet": "Herbivore",
+      "region": "Tropical & Subtropical Oceans",
+      "colorHex": "#4a7c59",
+      "tagline": "Ocean-migrating herbivore grazing tropical seagrass meadows and returning to natal beaches.",
+      "overview": "Named for the greenish hue of its subdermal fat—derived from a strict adult diet of seagrass and algae—the green sea turtle migrates thousands of kilometers between feeding lagoons and ancestral nesting beaches.",
+      "anatomyNotes": "Streamlined paddle-like flippers propel it effortlessly through coastal currents, while a serrated beak crops seagrass blades cleanly so meadows regrow healthier. Females navigate back to the exact beach where they hatched using Earth's magnetic field.",
+      "ecologyNotes": "Like other sea turtles, nest sand temperature determines hatchling sex: warmer sand produces females, cooler sand produces males.",
+      "keyFacts": [
+        "Adults are strictly herbivorous, maintaining healthy seagrass beds",
+        "Navigates thousands of kilometers via geomagnetic imprinting",
+        "Nest temperature determines whether hatchlings are male or female"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/4615/11037468"
+      ]
+    },
+    {
+      "id": "king-cobra",
+      "commonName": "King Cobra",
+      "scientificName": "Ophiophagus hannah",
+      "categoryId": "reptile",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Vulnerable",
+      "lengthCm": 450,
+      "weightKg": 9,
+      "topSpeedKmh": 20,
+      "lifespanYears": 20,
+      "diet": "Carnivore",
+      "region": "South & Southeast Asia",
+      "colorHex": "#786a4c",
+      "tagline": "World's longest venomous snake, feeding almost exclusively on other snakes.",
+      "overview": "The king cobra is the longest venomous snake on Earth, regularly exceeding 4 meters in length and preying primarily on other snakes—including pythons and cobras. When threatened, it flattens its neck ribs into a narrow hood and lifts one-third of its body upright to eye level with a human.",
+      "anatomyNotes": "Unlike most snakes, female king cobras build actual leaf-litter nests on the forest floor and fiercely guard their clutch until hatching.",
+      "ecologyNotes": "Its venom delivers potent neurotoxins in large volumes, though the species is generally shy and avoids human encounters when possible.",
+      "keyFacts": [
+        "Longest venomous snake on Earth up to 5.5 meters",
+        "Only snake known to build and guard a leaf-litter nest",
+        "Scientific name Ophiophagus literally means 'snake-eater'"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/177540/1491874"
+      ]
+    },
+    {
+      "id": "komodo-dragon",
+      "commonName": "Komodo Dragon",
+      "scientificName": "Varanus komodoensis",
+      "categoryId": "reptile",
+      "habitatId": "tropical-rainforest",
+      "conservationStatus": "Endangered",
+      "lengthCm": 300,
+      "weightKg": 90,
+      "topSpeedKmh": 20,
+      "lifespanYears": 30,
+      "diet": "Carnivore",
+      "region": "Lesser Sunda Islands (Indonesia)",
+      "colorHex": "#6e6556",
+      "tagline": "World's largest living lizard, subduing deer and buffalo with serrated teeth and venom.",
+      "overview": "Endemic to a handful of Indonesian islands including Komodo and Rinca, the Komodo dragon is the largest surviving monitor lizard. Adults ambush Timor deer, wild pigs, and water buffalo across dry monsoon savannas and monsoon forests.",
+      "anatomyNotes": "Long, forked yellow tongues taste airborne scent particles up to several kilometers away, while curved, shark-like serrated teeth and venom glands prevent blood clotting and cause rapid shock in bitten prey.",
+      "ecologyNotes": "Chain-mail-like osteoderm bony plates reinforce its scaly hide against rival dragons during territorial wrestling.",
+      "keyFacts": [
+        "Largest living lizard species reaching 3 meters",
+        "Venom glands lower prey blood pressure and prevent clotting",
+        "Females can reproduce via parthenogenesis without a mate"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/22884/123633058"
+      ]
+    },
+    {
+      "id": "saltwater-crocodile",
+      "commonName": "Saltwater Crocodile",
+      "scientificName": "Crocodylus porosus",
+      "categoryId": "reptile",
+      "habitatId": "coral-reefs",
+      "conservationStatus": "Least Concern",
+      "lengthCm": 600,
+      "weightKg": 1000,
+      "topSpeedKmh": 29,
+      "lifespanYears": 70,
+      "diet": "Carnivore",
+      "region": "Indo-Pacific & Northern Australia",
+      "colorHex": "#556b4f",
+      "tagline": "Largest living reptile on Earth, crossing open ocean between estuaries.",
+      "overview": "The saltwater crocodile is the largest living crocodilian and heaviest reptile on Earth, with large males exceeding 6 meters and 1,000 kilograms. Special salt-excreting glands on its tongue allow it to thrive in brackish mangroves and swim hundreds of kilometers across open sea.",
+      "anatomyNotes": "It delivers one of the strongest measured bite forces in the animal kingdom (over 16,000 newtons), powered by massive jaw-closing muscles, while a palatal valve seals its throat to open its mouth underwater.",
+      "ecologyNotes": "Using 'death rolls' to dismember large prey, saltwater crocodiles act as apex ambush predators along tropical river mouths and coastal reefs.",
+      "keyFacts": [
+        "Largest living reptile up to 6+ meters long",
+        "Possesses the strongest measured bite force of any living animal",
+        "Salt glands on the tongue enable long open-ocean swims"
+      ],
+      "sources": [
+        "https://www.iucnredlist.org/species/5668/3047556"
+      ]
+    }
+  ],
+  "lists": [
+    {
+      "id": "heaviest-animals",
+      "title": "Heaviest Living Animals",
+      "subtitle": "Ranked by adult body mass in kilograms across ocean giants and terrestrial megafauna.",
+      "metricLabel": "Weight",
+      "items": [
+        {
+          "id": "blue-whale",
+          "valueDisplay": "150,000 kg"
+        },
+        {
+          "id": "sperm-whale",
+          "valueDisplay": "45,000 kg"
+        },
+        {
+          "id": "whale-shark",
+          "valueDisplay": "19,000 kg"
+        },
+        {
+          "id": "african-bush-elephant",
+          "valueDisplay": "6,000 kg"
+        },
+        {
+          "id": "orca",
+          "valueDisplay": "5,400 kg"
+        },
+        {
+          "id": "great-white-shark",
+          "valueDisplay": "2,000 kg"
+        },
+        {
+          "id": "hippopotamus",
+          "valueDisplay": "1,800 kg"
+        },
+        {
+          "id": "reef-manta-ray",
+          "valueDisplay": "1,400 kg"
+        },
+        {
+          "id": "masai-giraffe",
+          "valueDisplay": "1,200 kg"
+        },
+        {
+          "id": "saltwater-crocodile",
+          "valueDisplay": "1,000 kg"
+        }
+      ]
+    },
+    {
+      "id": "fastest-animals",
+      "title": "Fastest Animals in the Atlas",
+      "subtitle": "Ranked by peak recorded burst speed in air, water, or across open ground.",
+      "metricLabel": "Top Speed",
+      "items": [
+        {
+          "id": "peregrine-falcon",
+          "valueDisplay": "320 km/h"
+        },
+        {
+          "id": "bald-eagle",
+          "valueDisplay": "120 km/h"
+        },
+        {
+          "id": "cheetah",
+          "valueDisplay": "112 km/h"
+        },
+        {
+          "id": "wandering-albatross",
+          "valueDisplay": "108 km/h"
+        },
+        {
+          "id": "peacock-mantis-shrimp",
+          "valueDisplay": "83 km/h"
+        },
+        {
+          "id": "harpy-eagle",
+          "valueDisplay": "80 km/h"
+        },
+        {
+          "id": "snowy-owl",
+          "valueDisplay": "80 km/h"
+        },
+        {
+          "id": "african-lion",
+          "valueDisplay": "80 km/h"
+        },
+        {
+          "id": "jaguar",
+          "valueDisplay": "80 km/h"
+        },
+        {
+          "id": "common-ostrich",
+          "valueDisplay": "70 km/h"
+        }
+      ]
+    },
+    {
+      "id": "longest-lived",
+      "title": "Longest-Lived Animal Species",
+      "subtitle": "Ranked by typical maximum wild lifespan in years.",
+      "metricLabel": "Lifespan",
+      "items": [
+        {
+          "id": "galapagos-giant-tortoise",
+          "valueDisplay": "150 yr"
+        },
+        {
+          "id": "coelacanth",
+          "valueDisplay": "100 yr"
+        },
+        {
+          "id": "blue-whale",
+          "valueDisplay": "85 yr"
+        },
+        {
+          "id": "whale-shark",
+          "valueDisplay": "80 yr"
+        },
+        {
+          "id": "orca",
+          "valueDisplay": "80 yr"
+        },
+        {
+          "id": "great-white-shark",
+          "valueDisplay": "70 yr"
+        },
+        {
+          "id": "african-bush-elephant",
+          "valueDisplay": "70 yr"
+        },
+        {
+          "id": "sperm-whale",
+          "valueDisplay": "70 yr"
+        },
+        {
+          "id": "green-sea-turtle",
+          "valueDisplay": "70 yr"
+        },
+        {
+          "id": "saltwater-crocodile",
+          "valueDisplay": "70 yr"
+        }
+      ]
+    },
+    {
+      "id": "longest-animals",
+      "title": "Longest Animals by Body Length",
+      "subtitle": "Ranked from nose to tail (or tentacle tip) in meters and centimeters.",
+      "metricLabel": "Length",
+      "items": [
+        {
+          "id": "blue-whale",
+          "valueDisplay": "30.0 m"
+        },
+        {
+          "id": "sperm-whale",
+          "valueDisplay": "18.0 m"
+        },
+        {
+          "id": "giant-squid",
+          "valueDisplay": "13.0 m"
+        },
+        {
+          "id": "whale-shark",
+          "valueDisplay": "12.0 m"
+        },
+        {
+          "id": "orca",
+          "valueDisplay": "9.0 m"
+        },
+        {
+          "id": "african-bush-elephant",
+          "valueDisplay": "6.5 m"
+        },
+        {
+          "id": "green-anaconda",
+          "valueDisplay": "6.5 m"
+        },
+        {
+          "id": "great-white-shark",
+          "valueDisplay": "6.0 m"
+        },
+        {
+          "id": "saltwater-crocodile",
+          "valueDisplay": "6.0 m"
+        },
+        {
+          "id": "masai-giraffe",
+          "valueDisplay": "5.5 m"
+        }
+      ]
+    },
+    {
+      "id": "threatened-wildlife",
+      "title": "Critically Endangered & Endangered Spotlight",
+      "subtitle": "High-priority species facing acute habitat loss, climate shifts, or poaching pressure.",
+      "metricLabel": "IUCN Status",
+      "items": [
+        {
+          "id": "axolotl",
+          "valueDisplay": "Critically Endangered"
+        },
+        {
+          "id": "chinese-giant-salamander",
+          "valueDisplay": "Critically Endangered"
+        },
+        {
+          "id": "goliath-frog",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "coelacanth",
+          "valueDisplay": "Critically Endangered"
+        },
+        {
+          "id": "whale-shark",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "african-bush-elephant",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "blue-whale",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "masai-giraffe",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "mountain-gorilla",
+          "valueDisplay": "Endangered"
+        },
+        {
+          "id": "galapagos-giant-tortoise",
+          "valueDisplay": "Endangered"
+        }
+      ]
+    }
+  ],
+  "images": {
+    "animals": {},
+    "habitats": {}
+  }
+}

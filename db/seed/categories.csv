@@ -1,0 +1,7 @@
+id,name,sort_order,description
+mammal,Mammals,1,"Warm-blooded vertebrates with hair or fur and mammary glands, spanning terrestrial megafauna, apex predators, bats, and ocean-going cetaceans."
+bird,Birds,2,"Feathered, warm-blooded vertebrates with beaks and hollow bones, ranging from high-speed falcons and ocean-spanning albatrosses to flightless ratites."
+reptile,Reptiles,3,"Ectothermic, scale-covered vertebrates including crocodilians, giant tortoises, sea turtles, monitor lizards, and constrictors."
+amphibian,Amphibians,4,"Moist-skinned vertebrates bridging aquatic and terrestrial habitats, from neotenic axolotls and giant salamanders to poison dart frogs."
+fish,Fish,5,"Gill-breathing aquatic vertebrates spanning cartilaginous sharks and manta rays to bony reef swimmers and migratory pelagic giants."
+invertebrate,Invertebrates,6,"Spineless animals comprising over 95% of animal species, represented here by intelligent cephalopods, giant arthropods, and reef-building or pelagic specialists."
