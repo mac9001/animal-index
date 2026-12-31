@@ -1854,7 +1854,27 @@
     }
   ],
   "images": {
-    "animals": {},
+    "animals": {
+      "african-bush-elephant": "/images/animals/african-bush-elephant.jpg",
+      "african-lion": "/images/animals/african-lion.jpg",
+      "arctic-fox": "/images/animals/arctic-fox.png",
+      "axolotl": "/images/animals/axolotl.jpg",
+      "bald-eagle": "/images/animals/bald-eagle.jpg",
+      "blue-whale": "/images/animals/blue-whale.jpg",
+      "cheetah": "/images/animals/cheetah.jpg",
+      "giant-pacific-octopus": "/images/animals/giant-pacific-octopus.jpg",
+      "giant-panda": "/images/animals/giant-panda.png",
+      "great-white-shark": "/images/animals/great-white-shark.jpg",
+      "jaguar": "/images/animals/jaguar.png",
+      "komodo-dragon": "/images/animals/komodo-dragon.jpg",
+      "masai-giraffe": "/images/animals/masai-giraffe.jpg",
+      "mountain-gorilla": "/images/animals/mountain-gorilla.jpg",
+      "peregrine-falcon": "/images/animals/peregrine-falcon.jpg",
+      "polar-bear": "/images/animals/polar-bear.jpg",
+      "snow-leopard": "/images/animals/snow-leopard.jpg",
+      "spotted-hyena": "/images/animals/spotted-hyena.png",
+      "three-toed-sloth": "/images/animals/three-toed-sloth.png"
+    },
     "habitats": {}
   }
 }
