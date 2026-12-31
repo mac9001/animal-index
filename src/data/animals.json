@@ -1862,18 +1862,23 @@
       "bald-eagle": "/images/animals/bald-eagle.jpg",
       "blue-whale": "/images/animals/blue-whale.jpg",
       "cheetah": "/images/animals/cheetah.jpg",
+      "emperor-penguin": "/images/animals/emperor-penguin.png",
       "giant-pacific-octopus": "/images/animals/giant-pacific-octopus.jpg",
       "giant-panda": "/images/animals/giant-panda.png",
+      "gray-wolf": "/images/animals/gray-wolf.png",
       "great-white-shark": "/images/animals/great-white-shark.jpg",
+      "grizzly-bear": "/images/animals/grizzly-bear.png",
       "jaguar": "/images/animals/jaguar.png",
       "komodo-dragon": "/images/animals/komodo-dragon.jpg",
       "masai-giraffe": "/images/animals/masai-giraffe.jpg",
       "mountain-gorilla": "/images/animals/mountain-gorilla.jpg",
+      "orca": "/images/animals/orca.png",
       "peregrine-falcon": "/images/animals/peregrine-falcon.jpg",
       "polar-bear": "/images/animals/polar-bear.jpg",
       "snow-leopard": "/images/animals/snow-leopard.jpg",
       "spotted-hyena": "/images/animals/spotted-hyena.png",
-      "three-toed-sloth": "/images/animals/three-toed-sloth.png"
+      "three-toed-sloth": "/images/animals/three-toed-sloth.png",
+      "whale-shark": "/images/animals/whale-shark.png"
     },
     "habitats": {}
   }
