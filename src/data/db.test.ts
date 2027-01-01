@@ -14,7 +14,7 @@ describe('Animal Index database integrity', () => {
   it('contains all expected categories, habitats, animals, and lists', () => {
     expect(getAllCategories().length).toBe(6);
     expect(getAllHabitats().length).toBe(8);
-    expect(getAllAnimals().length).toBe(54);
+    expect(getAllAnimals().length).toBe(500);
     expect(getAllLists().length).toBe(5);
   });
 

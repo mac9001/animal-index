@@ -38,7 +38,7 @@ const routes = [
   {
     url: '/habitats/',
     title: "Earth's Biomes & Wildlife Habitats | Animal Index",
-    description: `Explore ${db.habitats.length} major terrestrial, freshwater, and marine habitats and the wildlife adapted to each.`
+    description: `Explore ${db.habitats.length} major terrestrial and freshwater habitats and the wildlife adapted to each.`
   },
   {
     url: '/lists/',

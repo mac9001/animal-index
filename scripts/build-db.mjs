@@ -231,7 +231,7 @@ const lists = [
   {
     id: 'heaviest-animals',
     title: 'Heaviest Living Animals',
-    subtitle: 'Ranked by adult body mass in kilograms across ocean giants and terrestrial megafauna.',
+    subtitle: 'Ranked by adult body mass in kilograms across terrestrial megafauna and freshwater giants.',
     metricLabel: 'Weight',
     items: [...animals]
       .filter((a) => a.weightKg !== null)
