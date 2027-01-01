@@ -1914,6 +1914,9 @@
       "african-savanna": "/images/habitats/african-savanna.png",
       "arid-desert": "/images/habitats/arid-desert.png",
       "boreal-tundra": "/images/habitats/boreal-tundra.png",
+      "coral-reefs": "/images/habitats/coral-reefs.png",
+      "freshwater-wetlands": "/images/habitats/freshwater-wetlands.png",
+      "open-ocean": "/images/habitats/open-ocean.png",
       "temperate-forest": "/images/habitats/temperate-forest.png",
       "tropical-rainforest": "/images/habitats/tropical-rainforest.png"
     }
