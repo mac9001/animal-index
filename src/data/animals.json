@@ -1910,6 +1910,12 @@
       "wandering-albatross": "/images/animals/wandering-albatross.png",
       "whale-shark": "/images/animals/whale-shark.png"
     },
-    "habitats": {}
+    "habitats": {
+      "african-savanna": "/images/habitats/african-savanna.png",
+      "arid-desert": "/images/habitats/arid-desert.png",
+      "boreal-tundra": "/images/habitats/boreal-tundra.png",
+      "temperate-forest": "/images/habitats/temperate-forest.png",
+      "tropical-rainforest": "/images/habitats/tropical-rainforest.png"
+    }
   }
 }
